@@ -1,0 +1,14 @@
+C:\Users\husse\OneDrive\سطح المكتب\Hakcathon_quiz\bin\Debug\net9.0\Hakcathon_quiz.exe
+C:\Users\husse\OneDrive\سطح المكتب\Hakcathon_quiz\bin\Debug\net9.0\Hakcathon_quiz.deps.json
+C:\Users\husse\OneDrive\سطح المكتب\Hakcathon_quiz\bin\Debug\net9.0\Hakcathon_quiz.runtimeconfig.json
+C:\Users\husse\OneDrive\سطح المكتب\Hakcathon_quiz\bin\Debug\net9.0\Hakcathon_quiz.dll
+C:\Users\husse\OneDrive\سطح المكتب\Hakcathon_quiz\bin\Debug\net9.0\Hakcathon_quiz.pdb
+C:\Users\husse\OneDrive\سطح المكتب\Hakcathon_quiz\obj\Debug\net9.0\Hakcathon_quiz.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\husse\OneDrive\سطح المكتب\Hakcathon_quiz\obj\Debug\net9.0\Hakcathon_quiz.AssemblyInfoInputs.cache
+C:\Users\husse\OneDrive\سطح المكتب\Hakcathon_quiz\obj\Debug\net9.0\Hakcathon_quiz.AssemblyInfo.cs
+C:\Users\husse\OneDrive\سطح المكتب\Hakcathon_quiz\obj\Debug\net9.0\Hakcathon_quiz.csproj.CoreCompileInputs.cache
+C:\Users\husse\OneDrive\سطح المكتب\Hakcathon_quiz\obj\Debug\net9.0\Hakcathon_quiz.dll
+C:\Users\husse\OneDrive\سطح المكتب\Hakcathon_quiz\obj\Debug\net9.0\refint\Hakcathon_quiz.dll
+C:\Users\husse\OneDrive\سطح المكتب\Hakcathon_quiz\obj\Debug\net9.0\Hakcathon_quiz.pdb
+C:\Users\husse\OneDrive\سطح المكتب\Hakcathon_quiz\obj\Debug\net9.0\Hakcathon_quiz.genruntimeconfig.cache
+C:\Users\husse\OneDrive\سطح المكتب\Hakcathon_quiz\obj\Debug\net9.0\ref\Hakcathon_quiz.dll
